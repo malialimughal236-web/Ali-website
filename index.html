@@ -19,6 +19,7 @@ nav button:hover { color:#38BDF8; }
 .fb-btn { display:inline-block; background:#1877F2; color:white; padding:15px 28px; border-radius:50px; text-decoration:none; font-weight:700; font-size:17px; margin-top:20px; }
 .section { padding:30px 15px; display:none; }
 .section.active { display:block; }
+.section h2{ color:#0F172A; }
 .card { background:white; color:#1E293B; border-radius:20px; padding:20px; margin:15px auto; max-width:430px; text-align:left; box-shadow:0 10px 25px rgba(15,23,42,0.08); border:1px solid #E2E8F0; }
 .card h3 { color:#1E3A8A; margin:10px 0 8px; font-weight:700; font-size:18px; }
 .card p { font-size:15px; color:#475569; }
@@ -35,12 +36,14 @@ nav button:hover { color:#38BDF8; }
 </style>
 </head>
 <body>
+
 <nav>
   <button onclick="showPage('home')">Home</button>
   <button onclick="showPage('services')">Services</button>
   <button onclick="showPage('apps')">My Apps</button>
   <button onclick="showPage('contact')">Contact</button>
 </nav>
+
 <div id="home" class="section active">
   <div class="hero">
     <h1>Ali Mobile App Development</h1>
@@ -51,43 +54,50 @@ nav button:hover { color:#38BDF8; }
     <br><br>
     <p style="font-size:14px;">Message us in our Facebook Group, we will reply quickly.</p>
   </div>
+
   <h2 style="margin-top:25px;">My Created Future Apps</h2>
+
   <div class="card">
     <span class="badge">APP 1 - TRAVEL FUTURE</span>
     <p class="photo-label">Photo - Tap To View Full Size</p>
-    <img class="app-photo" src="pic1.jpg" alt="Travel app preview" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=80" alt="Travel app preview" onclick="openPhoto(this.src)">
     <h3>Portal Travel App</h3>
     <p>1. Select Location<br>2. Open Portal<br>3. Step Through<br><br>Select The Swiss Alps and reach there in seconds.</p>
   </div>
+
   <div class="card">
     <span class="badge">APP 2 - 3D FUTURE</span>
     <p class="photo-label">Photo - Tap To View Full Size</p>
-    <img class="app-photo" src="pic2.jpg" alt="3D shoe app preview" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="3D shoe app preview" onclick="openPhoto(this.src)">
     <h3>AuraLink - Manifest Digital Objects</h3>
     <p>1. Scan Object<br>2. Manifest<br>3. Interact<br><br>Scan any object and bring it into physical reality as a 3D hologram.</p>
   </div>
+
   <div class="card">
     <span class="badge">APP 3 - FOOD FUTURE</span>
     <p class="photo-label">Photo - Tap To View Full Size</p>
-    <img class="app-photo" src="pic3.jpg" alt="Food delivery app preview" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Food delivery app preview" onclick="openPhoto(this.src)">
     <h3>NexFood - Food Delivery App</h3>
     <p>1. Order Food<br>2. Track Live On Map<br>3. Fast Delivery<br><br>Order your favourite food and track your rider live on map.</p>
   </div>
+
   <div class="card">
     <span class="badge">APP 4 - SHOPPING FUTURE</span>
     <p class="photo-label">Photo - Tap To View Full Size</p>
-    <img class="app-photo" src="pic4.jpg" alt="Shopping app preview" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Shopping app preview" onclick="openPhoto(this.src)">
     <h3>NexShop - Future Shopping App</h3>
     <p>1. Browse Products<br>2. Preview In AR<br>3. Order Now<br><br>Shop sneakers, headphones and watches with AR preview and fast delivery.</p>
   </div>
+
   <h2>App Pictures</h2>
   <div class="gallery">
-    <img src="pic1.jpg" alt="Travel app picture" onclick="openPhoto(this.src)">
-    <img src="pic2.jpg" alt="3D app picture" onclick="openPhoto(this.src)">
-    <img src="pic3.jpg" alt="Food app picture" onclick="openPhoto(this.src)">
-    <img src="pic4.jpg" alt="Shopping app picture" onclick="openPhoto(this.src)">
+    <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=80" alt="Travel app picture" onclick="openPhoto(this.src)">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="3D app picture" onclick="openPhoto(this.src)">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Food app picture" onclick="openPhoto(this.src)">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Shopping app picture" onclick="openPhoto(this.src)">
   </div>
 </div>
+
 <div id="services" class="section">
   <h1>Our Services</h1>
   <p style="color:#64748B;margin:10px 0;">Choose the best service for your business growth.</p><br>
@@ -96,26 +106,28 @@ nav button:hover { color:#38BDF8; }
   <div class="card"><h3>Logo & Poster Design</h3><p>Attractive logo and poster to make your brand stand out.</p></div>
   <a class="fb-btn" href="https://www.facebook.com/share/1DsKnknt5p/" target="_blank" rel="noopener">Message Us On Facebook</a>
 </div>
+
 <div id="apps" class="section">
   <h1>My Apps Photos</h1>
   <p style="color:#64748B;margin:10px 0;">See how my future apps look.</p><br>
   <div class="card">
-    <img class="app-photo" src="pic1.jpg" alt="Travel app picture" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=80" alt="Travel app picture" onclick="openPhoto(this.src)">
     <h3>Portal Travel App</h3><p>Select Location - Open Portal - Step Through</p>
   </div>
   <div class="card">
-    <img class="app-photo" src="pic2.jpg" alt="3D app picture" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="3D app picture" onclick="openPhoto(this.src)">
     <h3>AuraLink App</h3><p>Scan - Manifest - Interact</p>
   </div>
   <div class="card">
-    <img class="app-photo" src="pic3.jpg" alt="Food app picture" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Food app picture" onclick="openPhoto(this.src)">
     <h3>NexFood App</h3><p>Order - Track Live - Fast Delivery</p>
   </div>
   <div class="card">
-    <img class="app-photo" src="pic4.jpg" alt="Shopping app picture" onclick="openPhoto(this.src)">
+    <img class="app-photo" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Shopping app picture" onclick="openPhoto(this.src)">
     <h3>NexShop App</h3><p>Browse - Preview In AR - Order Now</p>
   </div>
 </div>
+
 <div id="contact" class="section">
   <h1>Contact Us</h1><br>
   <div class="card" style="text-align:center">
@@ -125,11 +137,14 @@ nav button:hover { color:#38BDF8; }
     <a class="fb-btn" href="https://www.facebook.com/share/1DsKnknt5p/" target="_blank" rel="noopener">Message In Facebook Group</a>
   </div>
 </div>
+
 <div class="footer">© 2026 Ali Mobile App Development - Sadiqabad</div>
+
 <div id="photoViewer" onclick="closePhoto()">
   <button id="closePhoto" aria-label="Close photo">×</button>
   <img id="largePhoto" src="" alt="Full screen photo">
 </div>
+
 <script>
 function showPage(id){
   document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
